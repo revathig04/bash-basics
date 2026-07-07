@@ -6,7 +6,6 @@ This repository contains my Bash scripting practice as part of my Linux learning
 
 ## Contents
 
-- Hello World Bash Script
 - Basic Bash Challenges
 - User Input
 - Variables
